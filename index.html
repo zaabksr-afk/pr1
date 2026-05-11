@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pampanga Flower Shop - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- LOGIN PAGE (SHOWS FIRST) -->
+    <div id="loginPage" class="login-overlay">
+        <!-- Login Container -->
+        <div class="login-container">
+            <div class="login-box">
+                <h1>Login</h1>
+                <p>Sign in to start customizing</p>
+                
+                <form class="login-form">
+                    <input type="email" id="email" placeholder="Email" required>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <button type="submit" class="login-btn">Sign In</button>
+                </form>
+                
+                <div class="login-footer">
+                    Don't have an account? <a href="#">Create one</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- YOUR ORIGINAL LANDING PAGE (Hidden until login) -->
+    <div id="landingPage" style="display: none;">
+        <!-- Navigation (Page 2) -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo">Pampanga Flower Shop</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#Start Customizing" class="nav-link">Start Customizing</a></li>
+                </ul>
+                <div class="user-profile">
+                    <div class="User-icon">👤</div>
+                    <button id="logoutBtn" class="logout-btn">Logout</button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- YOUR ORIGINAL CONTENT - UNCHANGED -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <p class="cta-first">❤️ Handcrafted with love in Pampanga</p>
+                <h1 class="hero-title">Create Your</h1>
+                <h1 class="hero-title2">Dream Bouquet</h1>
+                <p class="hero-subtitle">Mix flowers, choose wrappers, and design a <br> bouquet made just for your loved ones.</p>
+                <div class="hero-buttons">
+                    <a href="#features" class="cta-primary">Start Customizing</a>
+                    <a href="#demo" class="cta-secondary">About us</a>
+                    <p href="tags" class="link1">🌺 Premium Flowers</p>
+                    <p href="tags" class="link3">🎀 Custom Wrapping</p>
+                    <p href="tags" class="link2">✅ Pick up</p>
+                </div>
+            </div>
+        </section>
+
+  <!-- TITLE -->
+  <section class="title reveal">
+    <h1>Bouquets for <em>Every Occasion</em></h1>
+  </section>
+
+  <!-- GRID -->
+  <section class="grid">
+
+    <div class="card" onclick="goToAnniversary()">
+      <img src="images/anniversary.jpg">
+      <div class="tag">Anniversary Picks</div>
+      <div class="label">Anniversary Flowers</div>
+    </div>
+
+    <div class="card" onclick="location.href='birthday.html'">
+      <img src="images/birthday.jpg">
+      <div class="tag">Birthday Picks</div>
+      <div class="label">Birthday Flowers</div>
+    </div>
+
+    <div class="card">
+      <img src="images/congrats.jpg">
+      <div class="tag">Congratulatory Picks</div>
+      <div class="label">Congratulatory Flowers</div>
+    </div>
+
+    <div class="card">
+      <img src="images/getwell.jpg">
+      <div class="tag">Get Well Picks</div>
+      <div class="label">Get Well Flowers</div>
+    </div>
+
+    <div class="card">
+      <img src="images/apology.jpg">
+      <div class="tag">Apology Picks</div>
+      <div class="label">Apology Flowers</div>
+    </div>
+
+    <div class="card">
+      <img src="images/romantic.jpg">
+      <div class="tag">Romantic Picks</div>
+      <div class="label">Romantic Flowers</div>
+    </div>
+
+    <div class="card">
+      <img src="images/sympathy.jpg">
+      <div class="tag">Sympathy Picks</div>
+      <div class="label">Sympathy & Funeral Flowers</div>
+    </div>
+
+    <div class="card">
+      <img src="images/thankyou.jpg">
+      <div class="tag">Thank You Picks</div>
+      <div class="label">Thank You Flowers</div>
+    </div>
+  </section>
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower Type Section</title>
+
+<link rel="stylesheet" href="flower-type.css">
+</head>
+
+<body>
+
+<!-- TITLE SECTION ONLY -->
+<section class="fts-title-section">
+  <h1>Browse by Flower Type</h1>
+</section>
+
+<!-- GRID SECTION -->
+<section class="fts-grid">
+
+  <div class="fts-card">
+    <img src="images/roses.jpg" class="fts-card-img">
+    <div class="fts-card-tag">Roses</div>
+    <div class="fts-card-label">Rose Bouquets</div>
+  </div>
+
+  <div class="fts-card">
+    <img src="images/sunflowers.jpg" class="fts-card-img">
+    <div class="fts-card-tag">Sunflowers</div>
+    <div class="fts-card-label">Sunflower Bouquets</div>
+  </div>
+
+  <div class="fts-card">
+    <img src="images/lilies.jpg" class="fts-card-img">
+    <div class="fts-card-tag">Lilies</div>
+    <div class="fts-card-label">Lily Bouquets</div>
+  </div>
+
+  <div class="fts-card">
+    <img src="images/carnations.jpg" class="fts-card-img">
+    <div class="fts-card-tag">Carnations</div>
+    <div class="fts-card-label">Carnation Bouquets</div>
+  </div>
+
+  <div class="fts-card">
+    <img src="images/tulips.jpg" class="fts-card-img">
+    <div class="fts-card-tag">Tulips</div>
+    <div class="fts-card-label">Tulip Bouquets</div>
+  </div>
+
+  <div class="fts-card">
+    <img src="images/gerberas.jpg" class="fts-card-img">
+    <div class="fts-card-tag">Gerberas</div>
+    <div class="fts-card-label">Gerbera Bouquets</div>
+  </div>
+
+</section>
+
+<script src="flower-type.js"></script>
+</body>
+</html>
+
+  <script src="script.js"></script>
+</body>
+</html>
+        <!-- All your original sections - EXACTLY the same -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Powerful Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌟</div>
+                        <h3>Fully Customizable</h3>
+                        <p>Choose every detail — flowers, colors, wrapping, and ribbon to create your perfect bouquet.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💗</div>
+                        <h3>Made with Love</h3>
+                        <p>Each bouquet is handcrafted by our expert florists using the freshest seasonal blooms.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎁</div>
+                        <h3>Perfect for Any Occasion</h3>
+                        <p>Birthdays, anniversaries, weddings, or just because — we have the perfect arrangement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2 class="section-title">Reviews</h2>
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3>Zaab Roque</h3>
+                        <div class="price">NIce</div>
+                        <ul>
+                            <li>wow</li>
+                            <li>okay</li>
+                            <li>good</li>
+                        </ul>
+                        <a href="#" class="cta-button">nice</a>
+                    </div>
+                    <div class="price-card popular">
+                        <h3>avril aquino</h3>
+                        <div class="price">Good</div>
+                        <ul>
+                            <li>wow</li>
+                            <li>okay</li>
+                            <li>good</li>
+                        </ul>
+                        <a href="#" class="cta-button">tap</a>
+                    </div>
+                    <div class="price-card">
+                        <h3>michael jackson</h3>
+                        <div class="price">Amazing</div>
+                        <ul>
+                            <li>wow</li>
+                            <li>okay</li>
+                            <li>good</li>
+                        </ul>
+                        <a href="#" class="cta-button">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial">
+                        <p>"Transformed our business completely!"</p>
+                        <div class="author">Zaab Roque, CEO</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5"></textarea>
+                    <button type="submit" class="cta-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2024 Your Company. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
