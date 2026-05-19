@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Birthday Flowers</title>
+
+  <link rel="stylesheet" href="birthday.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <div class="logo">Pampanga Flower Shop</div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="features.html" class="nav-link">Features</a></li>
+      <li><a href="customize.html" class="start-btn">Start Customizing</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+<!-- CATEGORY MENU -->
+<div class="category-menu">
+  <a href="#">Best Sellers</a>
+  <a href="#">Occasions</a>
+  <a href="#">Flowers</a>
+</div>
+
+<!-- CONTENT -->
+<section class="section">
+
+  <h1 class="title">Birthday Flowers</h1>
+
+  <div class="grid">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <img src="images/birthday1.png" alt="Amity">
+      <h3>Amity</h3>
+      <p class="price">₱3,090.00 PHP</p>
+
+      <div class="qty">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>0</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+      <img src="images/birthday2.png" alt="Sweeter Blooms">
+      <h3>Sweeter Blooms</h3>
+      <p class="price">₱3,690.00 PHP</p>
+
+      <div class="qty">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>0</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <img src="images/birthday3.png" alt="Sweet Rosie">
+      <h3>Sweet Rosie</h3>
+      <p class="price">₱3,890.00 PHP</p>
+
+      <div class="qty">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>0</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+      <img src="images/birthday4.png" alt="The Beloved Birthday">
+      <h3>The Beloved Birthday</h3>
+      <p class="price">₱3,390.00 PHP</p>
+
+      <div class="qty">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>0</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card">
+      <img src="images/birthday5.png" alt="Yours Truly">
+      <h3>Yours Truly</h3>
+      <p class="price">₱2,390.00 PHP</p>
+
+      <div class="qty">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>0</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card">
+      <img src="images/birthday6.png" alt="Peachie">
+      <h3>Peachie</h3>
+      <p class="price">₱3,590.00 PHP</p>
+
+      <div class="qty">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>0</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- JS -->
+<script>
+function changeQty(btn, amount) {
+  const span = btn.parentElement.querySelector("span");
+  let value = parseInt(span.textContent);
+
+  value += amount;
+
+  if (value < 0) {
+    value = 0;
+  }
+
+  span.textContent = value;
+}
+</script>
+
+</body>
+</html>
